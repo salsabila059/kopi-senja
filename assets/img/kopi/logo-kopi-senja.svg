@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Kopi Senja">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb25b"/>
+      <stop offset="1" stop-color="#e8833a"/>
+    </linearGradient>
+  </defs>
+  <!-- matahari senja -->
+  <path d="M14 34a18 18 0 0 1 36 0z" fill="url(#sun)"/>
+  <!-- uap kopi -->
+  <path d="M26 14c-3 3 3 5 0 8M32 11c-3 3 3 5 0 8M38 14c-3 3 3 5 0 8" fill="none" stroke="#fff3e6" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- cangkir -->
+  <path d="M12 34h36v4a16 16 0 0 1-16 16h-4a16 16 0 0 1-16-16z" fill="#f7f1e8"/>
+  <path d="M48 37h3a6 6 0 0 1 0 12h-4" fill="none" stroke="#f7f1e8" stroke-width="3.4"/>
+  <rect x="10" y="56" width="40" height="3.5" rx="1.75" fill="#f7f1e8"/>
+  <!-- garis horizon -->
+  <path d="M16 41h28" stroke="#c47a3a" stroke-width="2" stroke-linecap="round"/>
+</svg>
